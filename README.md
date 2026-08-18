@@ -13,6 +13,7 @@ Specializing in Protocol Architecture, Applied Cryptography, and Formal Verifica
 ![Yul](https://img.shields.io/badge/-Yul-090909?style=for-the-badge&logo=solidity)
 ![Rust](https://img.shields.io/badge/-Rust-090909?style=for-the-badge&logo=rust)
 ![Move](https://img.shields.io/badge/-Move-090909?style=for-the-badge&logo=rust)
+![Elixir](https://img.shields.io/badge/-Elixir-090909?style=for-the-badge&logo=elixir)
 
 ### 🔬 Security & Verification Stack
 - **Formal Verification**: Certora (CVL), Halmos, K-Framework, Sui-prover
