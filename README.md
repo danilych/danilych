@@ -22,7 +22,7 @@ Specializing in Protocol Architecture, Applied Cryptography, and Formal Verifica
 - **Frameworks**: Foundry (Forge/Cast), Hardhat, Soy
 
 ## 📈 Recent Focus: Formal Verification
-Over the last 6 months, I have pivoted deeply into **Formal Verification**. I specialize in:
+Over the last 1.5 years, I have pivoted deeply into **Formal Verification**. I specialize in:
 - Writing complex **Certora Spec (CVL)** for hybrid protocols (like ERC404/LayerZero).
 - Implementing **Invariant Testing** handlers to ensure system-wide state consistency.
 - Using **Symbolic Execution** to verify edge cases in mathematical libraries (FixedPoint, Bonding Curves).
